@@ -1,0 +1,9 @@
+{
+  "cpu": "8e72c1bc",
+  "mem": "9ef6376f",
+  "gpu": "daa828d9",
+  "vpu": "b78af055",
+  "dpu": "eb38ab8d",
+  "isp": "c98cc17f",
+  "tpu": "f058b350"
+}

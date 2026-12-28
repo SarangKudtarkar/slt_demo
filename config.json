@@ -1,0 +1,14 @@
+{
+  "tests": {
+    "cpu": {"critical": true,  "timeout_s": 10},
+    "mem": {"critical": true,  "timeout_s": 10},
+    "gpu": {"critical": false, "timeout_s": 10},
+    "vpu": {"critical": false, "timeout_s": 10},
+    "dpu": {"critical": false, "timeout_s": 10},
+    "isp": {"critical": false, "timeout_s": 10},
+    "tpu": {"critical": false, "timeout_s": 10}
+  },
+  "bin1_min_mhz": 2800,
+  "bin2_min_mhz": 2400,
+  "max_retries": 1
+}

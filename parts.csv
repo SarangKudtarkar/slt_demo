@@ -1,0 +1,9 @@
+part,fmax_mhz,fault,expected
+P001,3000,,BIN1
+P002,2600,,BIN2
+P003,3000,flip:cpu,REJECT
+P004,2900,flip:gpu,BIN3_DEGRADED
+P005,3000,flaky:tpu,RETEST
+P006,2900,hang:isp,RETEST
+P007,2100,,REJECT
+P008,2850,flip:mem,REJECT
